@@ -1,0 +1,24 @@
+{
+	"Credential": "cf",
+	"CF": {
+		"Target": "https://api.cf.us10-001.hana.ondemand.com",
+		"Organization": "8a063d3b-e7c1-4139-aa19-9752ff085e8d",
+		"Space": "5a24e99a-e876-4eb0-9088-aaa6174019fd"
+	},
+	"MobileService": {
+		"AdminAPI": "https://mobile-service-cockpit-api.cfapps.us10.hana.ondemand.com/cockpit/v1/org/8a063d3b-e7c1-4139-aa19-9752ff085e8d/space/5a24e99a-e876-4eb0-9088-aaa6174019fd",
+		"AppId": "apps.dflc.mdk.demo",
+		"Destination": [],
+		"Type": "standard"
+	},
+	"Onboarding": {
+		"Schema": "sapmobilesvcs",
+		"TimeZone": "UTC",
+		"URL": ""
+	},
+	"Build": {
+		"SourceMap": true,
+		"TSTarget": "es6",
+		"WMF": true
+	}
+}
